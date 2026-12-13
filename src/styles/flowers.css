@@ -1,0 +1,11 @@
+#jardin, #petalos { position:fixed; inset:0; pointer-events:none; overflow:hidden; transition:opacity 1.2s }
+#petalos { width:100%; height:100%; z-index:1 }
+[data-pantalla="ramo"] #jardin { opacity:.5 }
+[data-pantalla="ramo"] #petalos { opacity:.65 }
+.planta { position:absolute; font-size:var(--s); line-height:1.05; text-shadow:0 0 8px #fff }
+.planta pre, .mariposa pre { font-family:"Courier New",Consolas,monospace; font-weight:bold }
+.rosa { color:#cd5c84 } .lila { color:#8f74b4 } .sol { color:#c48d1f } .salvia, .vid { color:#6f9371 }
+.lejos { opacity:.45 }
+.espejo pre { transform:scaleX(-1) }
+.mariposa { position:absolute; left:0; top:0; font-size:11px; line-height:1 }
+@media (max-width:600px) { .planta { font-size:calc(var(--s) * .6) } .lejos { opacity:.3 } }

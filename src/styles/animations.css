@@ -1,0 +1,18 @@
+.planta pre { animation:escribe 2.6s steps(14) var(--d) both }
+.vid pre { animation:crece 4s ease-out both }
+.flota { animation:flota var(--t) ease-in-out var(--d) infinite alternate }
+.gira { animation:mece var(--t) ease-in-out infinite alternate }
+.mariposa pre { animation:aletea .35s ease-in-out infinite alternate }
+@keyframes escribe { from { clip-path:inset(0 0 100% 0) } to { clip-path:inset(0) } }
+@keyframes crece { from { clip-path:inset(0 100% 100% 0) } to { clip-path:inset(0) } }
+@keyframes flota { to { translate:6px -16px; rotate:4deg } }
+@keyframes mece { from { rotate:-14deg } to { rotate:14deg } }
+@keyframes aletea { to { transform:scaleX(.45) } }
+.chispa { position:fixed; z-index:9; pointer-events:none; text-shadow:0 0 10px #fff }
+.abriendo .izq { transform:translate(-80px,-40px) rotate(-60deg); opacity:0 }
+.abriendo .der { transform:translate(80px,-40px) rotate(60deg); opacity:0 }
+.abriendo .nudo { transform:scale(0); opacity:0 }
+.abriendo .tapa { transform:translateY(-140%) rotate(-20deg); opacity:0; transition-delay:.5s }
+.abriendo .cuerpo { transform:translateY(30%) scale(.8); opacity:0; transition-delay:.9s }
+.abriendo .luz { opacity:1; transform:scale(2.6) }
+.abriendo #abrir { opacity:0 }

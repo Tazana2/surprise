@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surprise <3 </title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+<body data-pantalla="juego">
+<div id="jardin" aria-hidden="true"></div>
+<canvas id="petalos" aria-hidden="true"></canvas>
+<!-- 1. Minijuego -->
+<section id="juego" class="pantalla activa">
+  <div class="marco entra" aria-hidden="true">✿ ❀ ✿</div>
+  <h1 class="pregunta entra">I adore you cutie, but what about you? Do you really like me?</h1>
+  <p id="reaccion" aria-live="polite"></p>
+  <button id="si" class="btn entra" style="--d:.3s">Yea ♥</button>
+  <button id="no" class="btn entra" style="--d:.45s" tabindex="-1">Nop, Srry!</button>
+</section>
+
+<!-- 2 y 3. Regalo y apertura -->
+<section id="regalo" class="pantalla" inert>
+  <h2 class="entra">Got you a little something <span style="white-space:nowrap">(￣▽￣)ノ</span></h2>
+  <div class="entra" style="--d:.25s">
+    <div class="caja">
+      <div class="luz"></div><div class="cuerpo"></div>
+      <div class="tapa"><i class="izq"></i><i class="der"></i><i class="nudo"></i></div>
+      <button id="abrir" class="btn">Open</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Ramo -->
+<section id="ramo" class="pantalla" inert>
+<header><h1 id="titulo"></h1></header>
+<main><canvas id="lienzo" role="img" aria-label="Ramo de lirios, claveles, gipsofilias, gerberas y girasoles en arte ASCII"></canvas></main>
+<footer>
+  <p id="frase"></p>
+  <p id="firma"></p>
+  <button id="repetir">Ver florecer otra vez</button>
+</footer>
+</section>
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
